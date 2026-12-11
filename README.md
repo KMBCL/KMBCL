@@ -31,27 +31,5 @@ L’architecture repose sur plusieurs modules fonctionnels partageant un socle c
 - séparation des responsabilités ;
 - architecture modulaire et maintenable.
 
-> Projet professionnel en cours. Le code source, les données et les détails d’architecture ne sont pas publics.
-
-### Logiciel de pilotage d’agents IA pour le développement logiciel
-
-Conception d’une plateforme destinée à encadrer l’utilisation d’agents IA dans des workflows de développement logiciel.
-
-L’objectif est de rendre leur utilisation plus structurée et contrôlable, notamment lorsque le volume de modifications produites devient important.
-
-La plateforme organise les différentes étapes d’une tâche de développement — préparation, exécution, contrôles et validation — selon un workflow défini, intégrant des points de décision humaine.
-
-Elle permet également de travailler sur des environnements isolés afin de limiter les risques sur le projet cible et de conserver une séparation claire entre le travail en cours et les versions de référence.
-
-Une attention particulière est portée à la stratégie de tests : le système peut exploiter les relations entre composants et tests afin d’adapter les vérifications au périmètre réellement modifié.
-
-**Principaux enjeux :**
-- orchestration d’agents IA ;
-- contrôle et validation des modifications ;
-- isolation des environnements de travail ;
-- reproductibilité des processus ;
-- automatisation des tests ;
-- architecture de workflows complexes.
-
 > Projet professionnel en cours. Seuls les principes généraux sont présentés ici ; les mécanismes internes et le code source ne sont pas publics.
 
